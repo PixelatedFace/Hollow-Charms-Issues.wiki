@@ -1,0 +1,2 @@
+# Hollow Charms Wiki
+* 
